@@ -1,0 +1,25 @@
+{
+  "subject": "Weekly project check-in",
+  "start": {
+    "dateTime": "2026-10-26T13:00:00",
+    "timeZone": "UTC"
+  },
+  "end": {
+    "dateTime": "2026-10-26T13:30:00",
+    "timeZone": "UTC"
+  },
+  "recurrence": {
+    "pattern": {
+      "type": "weekly",
+      "interval": 1,
+      "daysOfWeek": [
+        "monday"
+      ],
+      "firstDayOfWeek": "sunday"
+    },
+    "range": {
+      "type": "noEnd",
+      "startDate": "2026-10-26"
+    }
+  }
+}

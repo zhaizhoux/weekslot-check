@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weekslot-check"
+version = "0.1.0"
+description = "Check Graph weekly calendar payloads against a local-time meeting schedule before sending."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["Babel>=2.12,<3", "tzdata>=2024.1"]
+authors = [{name = "zhaizhoux"}]
+
+[project.scripts]
+weekslot-check = "weekslot_check.cli:main"
+
+[project.urls]
+Source = "https://github.com/zhaizhoux/weekslot-check"
+
+[tool.setuptools]
+packages = ["weekslot_check"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+
+[tool.setuptools.package-data]
+weekslot_check = ['*.json']
